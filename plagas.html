@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Las 4 Plagas de Oruro</title>
+
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+    <style>
+        html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-image: url("4pla.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center -240px; /* Sube la imagen */
+    font-family: Arial, sans-serif;
+}
+        .titulo {
+            position: absolute;
+            top: 20px;
+            width: 100%;
+            text-align: center;
+            z-index: 10;
+        }
+        .titulo h1 {
+            margin: 0;
+            font-size: 60px;
+            color: #FFD700;
+            text-shadow: 2px 2px 8px #000;
+        }
+
+        .titulo h2 {
+            margin-top: 10px;
+            font-size: 22px;
+            color: #FFFFFF;
+            font-weight: normal;
+            text-shadow: 2px 2px 6px #000;
+        }
+
+        model-viewer {
+            width: 100%;
+            height: 100vh;
+            background: transparent;
+        }
+        .btn-volver {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    background: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-volver:hover {
+    background: #838384;
+    transform: scale(1.05);
+}
+.botones-plagas button {
+    position: absolute;
+    z-index: 100;
+    background: #b0b0b0;   /* Plomito */
+    color: #000000;        /* Letras negras */
+    border: 2px solid #7a7a7a;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botones-plagas button:hover {
+    background: #d3d3d3;   /* Plomo más claro al pasar el mouse */
+    color: #000000;
+}
+.botones-plagas button {
+    background: #02060b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.botones-plagas button:hover {
+    background: #989ca1;
+}
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.4);
+    z-index:9999;
+}
+
+.popup-contenido{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:380px;
+    background:#f3f5f8;
+    color:rgb(3, 3, 3);
+    padding:25px;
+    border-radius:18px;
+    border:2px solid #2a2aea;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+.popup-contenido h2{
+    margin-top:0;
+    font-size:25px;
+}
+
+.popup-contenido p{
+    font-size:19px;
+}
+
+.cerrar{
+    float:right;
+    font-size:35px;
+    font-weight:bold;
+    color:rgb(13, 13, 13);
+    cursor:pointer;
+}
+
+.cerrar:hover{
+    color:rgb(21, 21, 21);
+}
+    </style>
+</head>
+<body>
+<a href="index.html" class="btn-volver">⬅ Volver al Inicio</a>
+    <div class="titulo">
+        <h1>LAS 4 PLAGAS DE</h1>
+        <h1>ORURO</h1>
+      <!--  <h2>La Serpiente, el Lagarto, el Sapo y la Hormiga</h2>-->
+    </div>
+
+<!-- BOTONES -->
+<div class="botones-plagas">
+
+    <!-- Encima de la Serpiente -->
+ <button
+    style="top: 220px; left: 180px;"
+    onclick="document.getElementById('popupSerpiente').style.display='block'">
+    Serpiente
+</button>
+
+    <!-- Encima de la Hormiga -->
+        <button
+    style="top: 150px; left: 950px;"
+    onclick="document.getElementById('popupHormiga').style.display='block'">
+    Hormiga
+</button>
+
+    <!-- Encima del Lagarto -->
+      <button
+    style="top: 620px; left: 350px;"
+    onclick="document.getElementById('popupLagarto').style.display='block'">
+    Lagarto
+</button>
+    <!-- Encima del Sapo -->
+    <button
+    style="top: 620px; left: 990px;"
+    onclick="document.getElementById('popupSapo').style.display='block'">
+    Sapo
+    </button>
+
+</div>
+<!-- Popup de la Serpiente -->
+<div id="popupSerpiente" class="popup">
+    <div class="popup-contenido">
+        <span class="cerrar"
+              onclick="document.getElementById('popupSerpiente').style.display='none'">
+            &times;
+        </span>
+
+        <h2>🐍 SERPIENTE</h2>
+
+        <p>
+            Según la leyenda de la Virgen del Socavón,
+            la serpiente fue una de las cuatro plagas enviadas
+            para destruir a los habitantes de Oruro, pero fue
+            vencida y convertida en piedra gracias a la protección
+            de la Virgen.
+        </p>
+    </div>
+</div>
+<div id="popupLagarto" class="popup">
+    <div class="popup-contenido">
+        <span class="cerrar"
+              onclick="document.getElementById('popupLagarto').style.display='none'">
+            &times;
+        </span>
+
+        <h2>🦎 Lagarto</h2>
+
+        <p>
+            El lagarto es una de las cuatro plagas de la leyenda de la Virgen
+            del Socavón. Según la tradición, intentó atacar la ciudad de Oruro,
+            pero fue derrotado por la protección de la Virgen y quedó convertido
+            en piedra.
+        </p>
+    </div>
+</div>
+<div id="popupSapo" class="popup">
+    <div class="popup-contenido">
+        <span class="cerrar"
+              onclick="document.getElementById('popupSapo').style.display='none'">
+            &times;
+        </span>
+
+        <h2>🐸 SAPO</h2>
+
+        <p>
+            El sapo forma parte de las cuatro plagas enviadas para destruir
+            a los habitantes de Oruro. De acuerdo con la leyenda, fue vencido
+            por la intervención milagrosa de la Virgen del Socavón y quedó
+            petrificado.
+        </p>
+    </div>
+</div>
+<div id="popupHormiga" class="popup">
+    <div class="popup-contenido">
+        <span class="cerrar"
+              onclick="document.getElementById('popupHormiga').style.display='none'">
+            &times;
+        </span>
+
+        <h2>🐜 Hormiga</h2>
+
+        <p>
+            La hormiga gigante es otra de las cuatro plagas de la tradición
+            orureña. Junto con la serpiente, el lagarto y el sapo, fue detenida
+            por el poder de la Virgen del Socavón, convirtiéndose en parte de la
+            leyenda y del patrimonio cultural de Oruro.
+        </p>
+    </div>
+</div>
+</body>
+</html>

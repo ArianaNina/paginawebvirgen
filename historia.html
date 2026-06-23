@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Historia de la Virgen del Socavón</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: url("sapo.jpg") no-repeat center center fixed;
+    background-size: cover;
+    background-position:center 0.10px;
+}
+/* Botón volver */
+.volver{
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: #3f6fd1;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.volver:hover{
+    background:#2f57a8;
+}
+
+/* Contenedor del libro */
+.contenedor{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+/* Libro */
+.libro{
+    position: relative;
+    width: 850px;      /* Cambia este valor para hacerlo más pequeño o grande */
+    height: 550px;
+    display: flex;
+    background: #f8f2de;
+    border-radius: 8px;
+    overflow: visible;
+    box-shadow: 0 15px 40px rgba(0,0,0,.6);
+}
+/* Hojas del lado izquierdo */
+.libro::before{
+    content:"";
+    position:absolute;
+    left:-12px;
+    top:8px;
+    width:12px;
+    height:96%;
+    background:repeating-linear-gradient(
+        to bottom,
+        #d8c8a0 0px,
+        #f8f2de 4px,
+        #d8c8a0 8px
+    );
+    border-radius:5px 0 0 5px;
+}
+/* Hojas del lado derecho */
+.libro::after{
+    content:"";
+    position:absolute;
+    right:-12px;
+    top:8px;
+    width:12px;
+    height:96%;
+    background:repeating-linear-gradient(
+        to bottom,
+        #d8c8a0 0px,
+        #f8f2de 4px,
+        #d8c8a0 8px
+    );
+    border-radius:0 5px 5px 0;
+}
+/* Página izquierda */
+.pagina{
+    width:50%;
+    padding:40px;
+    overflow-y:auto;
+    border-right:2px solid #2a231b;
+
+    /* Fondo de papel antiguo */
+    background: url("papel.jpg") no-repeat center center;
+    background-size: cover;
+}
+/* Página derecha */
+.pagina2{
+    width:50%;
+    padding:40px;
+    overflow-y:auto;
+
+    /* Fondo de papel antiguo */
+    background: url("papel1.jpg") no-repeat center center;
+    background-size: cover;
+}
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#573207;
+}
+
+p{
+    text-align:justify;
+    font-size:18px;
+    line-height:1.8;
+    color:#3a2a14;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Botón para volver -->
+<a href="index.html" class="volver">← Volver al Inicio</a>
+
+<div class="contenedor">
+
+    <div class="libro">
+
+        <!-- Hoja izquierda -->
+        <div class="pagina">
+            <h2>LA LEYENDA DE LA VIRGEN DEL SOCAVÓN</h2>
+
+            <p> Desde el año 1789 se tiene evidencia de la existencia de un cuadro, de mérito artístico,
+                 representando a la Virgen pintada sobre un muro que circundaba un solar abandonado en los 
+                 extramuros de la ciudad de Oruro, contiguo a las colinas denominadas Pie de Gallo y Tetilla, 
+                 que en la época eran asientos mineros de gran riqueza. También queda desde entonces el recuerdo de un milagro.
+
+              Por aquellos años vivía en Oruro el bandido de nombre Nina Nina (según otros, Chiru-Chiru),
+               a quien se adjudican muchos robos memorables, recordados en cuentos de tradición oral personificados 
+               por un asaltante que repartía el botín entre los más necesitados. A cambio el Nina Nina recibía .
+               refugio y alimento en los momentos de mayor persecución.
+
+        El éxito frente a las autoridades, motivó que comenzará una vida paralela que tuvo su momento más álgido en el 
+        amor por Lorenza, hija del acreditado comerciante orureño Sebastián Chuquiamo, dueño del gran almacén del populoso 
+        barrio Conchu-Páhta, se dispuso a cambiar de vida. Enterado el padre de la verdadera identidad del pretendiente,
+        prohibió la boda entre su hija y Nina Nina.
+
+        Pero la tarde de sábado de carnaval, el Nina Nina visitó el almacén y habló a solas con Lorenza,
+         quien desoyendo la orden del padre, aceptó escapar con el bandido. Cuando estaban a punto de abandonar 
+         la ciudad, el padre, que regresaba presuroso al negocio, los interceptó en plena calle. La hija enmudeció.
+        Todo estaba claro. Y ambos varones comenzaron a enfrentarse a cuchillo. 
+
+            </p>
+        </div>
+
+        <!-- Hoja derecha -->
+        <div class="pagina2">
+
+            <p>
+            La lucha fue tenaz. La lucha fue a muerte. Un golpe seco, un grito y el olor de la sangre anunciaron el final. 
+            Poco después una elegante mujer vestida de negro golpeaba la puerta del Hospital de Oruro. Hacía grandes 
+            esfuerzos para sostener en pie a Nina Nina y, una vez adentro, pagó por la mejor habitación y las atenciones
+            más esmeradas. La dama murmuró unas palabras al oído del herido y desapareció de la manera misteriosa como había 
+            aparecido a las puertas del Hospital.
+
+            El moribundo declaró al padre Carlos Borroneo Mantilla que una vez herido invocó el socorro de la virgen de la 
+            Candelaria, imagen que veneraba hacía años en una cueva de Ziquizamí y donde cada sábado encendía una vela a los pies de la imagen.
+
+            Varios testigos reconocieron la fisonomía y ropa de la virgen en la mujer vestida de negro, dándose paso así a la 
+            concepción del hecho milagroso que atrajo a miles de creyentes que acudían a diario al refugio de Nina Nina, convertida 
+            en modesta capilla.
+
+            El templo-santuario fue construido en 1891 y sufrió innumerables modificaciones y arreglos. Sus puertas tienen la siguiente inscripción:
+
+            
+        <p>  "Tu que gimes en una vida de crimen,</p>
+         <p>Sin embargo, puedes salvarte,</p>   
+         <p> Ven y prostérnate a los pies de la Virgen</p>
+        <p> A llorar tus pecados..."</p>
+        
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
